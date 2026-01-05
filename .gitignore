@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs and databases
+*.log
+*.db
+
+# App local data
+.assistant/
+
+# Installers and binaries
+OllamaSetup.exe
+
+# OS files
+Thumbs.db
+.DS_Store
